@@ -1,0 +1,17 @@
+[mcp_servers.apifox_crud]
+command = "node"
+args = [
+  "/ABSOLUTE/PATH/apifox-crud-mcp/dist/index.js",
+  "--transport",
+  "stdio"
+]
+
+[mcp_servers.apifox_crud.env]
+APIFOX_PROJECT_ID = "123456"
+
+# Remote configuration example
+# [mcp_servers.apifox_crud_remote]
+# url = "https://your-domain.com/mcp"
+# bearer_token_env_var = "APIFOX_MCP_API_KEY"
+# startup_timeout_sec = 20
+# tool_timeout_sec = 60

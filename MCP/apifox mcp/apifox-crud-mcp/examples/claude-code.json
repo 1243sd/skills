@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apifox-crud": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/apifox-crud-mcp/dist/index.js",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "APIFOX_PROJECT_ID": "123456"
+      }
+    }
+  }
+}
